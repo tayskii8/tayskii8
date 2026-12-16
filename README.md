@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Tavien Smith
 
-🎓 Computer Science @ University of South Carolina
-💻 Full-Stack Development | Software Engineering | Product
-🎯 Aspiring Software Engineer & Product Manager
+🎓 Computer Science @ University of South Carolina<br>
+💻 Full-Stack Development | Software Engineering | Product<br>
+🎯 Aspiring Software Engineer & Product Manager<br>
 📍 South Carolina
 
 ---
@@ -77,11 +77,11 @@ React, Node.js, JavaFX, Firebase
 Git, Linux, JSON
 
 ### Core Concepts
-Object-Oriented Programming
-Design Patterns (Strategy, Observer)
-UML & Software Design
-Agile / Scrum
-Data Structures & Discrete Structures
+Object-Oriented Programming<br>
+Design Patterns (Strategy, Observer)<br>
+UML & Software Design<br>
+Agile / Scrum<br>
+Data Structures & Discrete Structures<br>
 Computer Architecture
 
 ---
@@ -109,5 +109,5 @@ Long-term, I want to build technology that solves real problems and opens doors 
 
 ## 📫 Let's Connect
 
-📧 [taviensmith120@gmail.com](mailto:taviensmith120@gmail.com)
-💼 LinkedIn: [linkedin.com/in/tavien-smith-627a762bb](https://www.linkedin.com/in/tavien-smith-627a762bb)
+📧 [taviensmith120@gmail.com](mailto:taviensmith120@gmail.com)<br>
+💼 LinkedIn: [linkedin.com/in/tavien-smith-627a762bb](https://www.linkedin.com/in/tavien-smith-627a762bb)27a762bb](https://www.linkedin.com/in/tavien-smith-627a762bb)
